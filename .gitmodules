@@ -1,0 +1,3 @@
+[submodule "collins-demo"]
+	path = collins-demo
+	url = https://github.com/montanaromi/collins-demo.git
